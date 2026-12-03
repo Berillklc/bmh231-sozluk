@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnternet sitelerinin alan adlarını IP adreslerine çeviren sistemdir. Böylece kullanıcılar sayısal adresleri ezberlemek yerine site isimlerini kullanabilir.",
+    "ornek": "Tarayıcıya google.com yazdığımızda DNS, bu alan adının hangi IP adresine karşılık geldiğini bulur."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun gelen isteğe nasıl cevap verdiğini gösteren sayısal koddur. İsteğin başarılı olup olmadığını veya bir hata oluşup oluşmadığını belirtir.",
+    "ornek": "Bir web sayfası başarıyla açıldığında sunucu 200 durum kodunu gönderebilir."
+  },
+  {
+    "id": 3,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile web sunucusu arasında bilgi alışverişini sağlayan iletişim protokolüdür.",
+    "ornek": "Bir internet sitesine girdiğimizde tarayıcının sunucudan sayfa içeriğini istemesi HTTP üzerinden gerçekleşir."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Yazılım projelerinde yapılan değişiklikleri takip etmeye ve geçmiş sürümlere ulaşmaya yarayan bir versiyon kontrol sistemidir.",
+    "ornek": "Bir programcı kodunda değişiklik yaptığında Git sayesinde önceki sürümlerini görebilir."
+  },
+  {
+    "id": 5,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projeye ait dosyaların ve yapılan değişikliklerin saklandığı alandır.",
+    "ornek": "GitHub üzerinde oluşturduğumuz bir yazılım projesinin kodlarını sakladığımız alan bir repository'dir."
+  },
+  {
+    "id": 6,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projede yapılan değişikliklerin Git tarafından kayıt altına alınması işlemidir. Her commit, yapılan değişiklikleri açıklayan bir mesaj içerebilir.",
+    "ornek": "Bir programcı giriş ekranını tamamladıktan sonra yaptığı değişiklikleri \"Giriş ekranı eklendi\" mesajıyla commit edebilir."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "HTML etiketlerinin sayfadaki içeriklerin anlamına ve görevine uygun şekilde kullanılmasıdır.",
+    "ornek": "Bir internet sitesinin üst bölümünü oluştururken <header>, menüsünü oluştururken <nav> etiketinin kullanılması."
+  },
+  {
+    "id": 8,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 5,
+    "tanim": "HTML belgesinin tarayıcı tarafından ağaç şeklinde bir yapıya dönüştürülmüş halidir. JavaScript kullanılarak sayfadaki elemanlara erişilebilir ve değişiklik yapılabilir.",
+    "ornek": "Bir butona basıldığında sayfadaki başlığın JavaScript ile değiştirilmesi DOM sayesinde yapılabilir."
+  },
+  {
+    "id": 9,
+    "terim": "Kutu Modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "HTML elemanlarının web sayfasında nasıl yer kapladığını açıklayan CSS modelidir. İçerik, iç boşluk, kenarlık ve dış boşluktan oluşur.",
+    "ornek": "Bir kutuya CSS ile padding ve margin değerleri vererek kutunun iç ve dış boşluklarını ayarlayabiliriz."
+  },
+  {
+    "id": 10,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Bir HTML elemanında gerçekleşen belirli olayları takip eden ve olay gerçekleştiğinde çalıştırılan yapıdır.",
+    "ornek": "Bir butona tıklandığında ekrana mesaj yazdırmak için click olay dinleyicisi kullanılabilir."
+  },
+  {
+    "id": 11,
+    "terim": "Geri Çağırma Fonksiyonu",
+    "ingilizce": "Callback Function",
+    "hafta": 6,
+    "tanim": "Başka bir fonksiyona parametre olarak gönderilen ve belirlenen bir işlem gerçekleştiğinde çağrılan fonksiyondur.",
+    "ornek": "Bir butona tıklandığında çalışmasını istediğimiz fonksiyonu addEventListener içerisine verebiliriz."
+  },
+  {
+    "id": 12,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Farklı uygulamalar arasında veri alışverişi yapmak için kullanılan, okunması ve anlaşılması kolay bir veri biçimidir.",
+    "ornek": "Bir öğrenciye ait isim ve numara bilgileri JSON formatında saklanabilir: {\"isim\":\"Ali\",\"numara\":123}"
+  },
+  {
+    "id": 13,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Farklı yazılım uygulamalarının birbiriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan arayüzdür.",
+    "ornek": "Bir hava durumu uygulamasının internet üzerinden hava durumu bilgilerini başka bir servisten alması API sayesinde gerçekleşir."
+  },
+  {
+    "id": 14,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bir web uygulamasında belirli bir görevi yerine getiren, tekrar kullanılabilen bağımsız arayüz parçasıdır.",
+    "ornek": "Bir internet sitesinde farklı sayfalarda kullanılan giriş butonu veya menü bir bileşen olabilir."
+  },
+  {
+    "id": 15,
+    "terim": "Tek Sayfa Uygulaması",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "Sayfalar arasında geçiş yaparken her defasında tüm sayfanın yeniden yüklenmesine gerek kalmadan çalışan web uygulaması türüdür.",
+    "ornek": "Gmail'de gelen kutusundan gönderilen mesajlara geçerken tüm sayfanın baştan yüklenmemesi SPA yaklaşımına örnektir."
+  }
+]
