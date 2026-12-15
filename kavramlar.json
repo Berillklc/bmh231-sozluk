@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Sayfalar arasında geçiş yaparken her defasında tüm sayfanın yeniden yüklenmesine gerek kalmadan çalışan web uygulaması türüdür.",
     "ornek": "Gmail'de gelen kutusundan gönderilen mesajlara geçerken tüm sayfanın baştan yüklenmemesi SPA yaklaşımına örnektir."
+  },
+  {
+    "id": 16,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcı üzerinden sunuculara asenkron HTTP istekleri göndermeyi ve gelen yanıtları Promise yapısıyla işlemeyi sağlayan modern JavaScript arayüzüdür.",
+    "ornek": "Sayfa açıldığında fetch('kavramlar.json') komutuyla kavram listesinin sunucudan çekilmesi."
+  },
+  {
+    "id": 17,
+    "terim": "Yerel Depolama",
+    "ingilizce": "LocalStorage",
+    "hafta": 8,
+    "tanim": "Web sitelerinin tarayıcı kapatılsa bile silinmeyen verileri kullanıcının cihazında anahtar-değer çiftleri olarak saklamasını sağlayan tarayıcı özelliğidir.",
+    "ornek": "Kullanıcının seçtiği karanlık tema tercihinin sayfa yenilendiğinde hatırlanması."
+  },
+  {
+    "id": 18,
+    "terim": "Durum Yönetimi",
+    "ingilizce": "State Management",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzündeki verilerin ve bileşenlerin anlık durumlarının uygulama genelinde tutarlı şekilde takip edilip güncellenmesi sürecidir.",
+    "ornek": "Alışveriş sepetine ürün eklendiğinde üst menüdeki sepet sayacının anında güncellenmesi."
+  },
+  {
+    "id": 19,
+    "terim": "Sunucu Taraflı Render",
+    "ingilizce": "Server-Side Rendering (SSR)",
+    "hafta": 10,
+    "tanim": "Web sayfasının HTML içeriğinin her istekte sunucu tarafında oluşturulup tarayıcıya hazır şekilde gönderilmesi yöntemidir.",
+    "ornek": "Arama motorlarının sayfa içeriğini doğrudan okuyabilmesi için HTML çıktısının sunucuda üretilmesi."
+  },
+  {
+    "id": 20,
+    "terim": "İstemci Taraflı Render",
+    "ingilizce": "Client-Side Rendering (CSR)",
+    "hafta": 10,
+    "tanim": "Sunucunun boş bir HTML iskeleti ve JavaScript dosyaları gönderdiği, sayfa içeriğinin ise tarayıcıda JavaScript çalıştırılarak oluşturulduğu yöntemdir.",
+    "ornek": "JSON dosyasındaki verilerin tarayıcıda JavaScript ile döngüye sokulup ekrana kart olarak basılması."
+  },
+  {
+    "id": 21,
+    "terim": "Statik Site Üretimi",
+    "ingilizce": "Static Site Generation (SSG)",
+    "hafta": 10,
+    "tanim": "Web sayfalarının kullanıcı siteye girdiğinde değil, proje derlenirken önceden HTML dosyaları olarak hazırlanması stratejisidir.",
+    "ornek": "Blog yazılarının önceden HTML dosyalarına dönüştürülüp GitHub Pages üzerinde çok hızlı sunulması."
+  },
+  {
+    "id": 22,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Mevcut bir arayüz kütüphanesinin üzerine yönlendirme (routing), SSR ve SSG gibi tam kapsamlı geliştirme özellikleri ekleyen üst çatıdır.",
+    "ornek": "React tabanlı projelerde sunucu taraflı render yapmak için Next.js kullanılması."
+  },
+  {
+    "id": 23,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer",
+    "hafta": 11,
+    "tanim": "İstemci ile sunucu arasında HTTP metodlarını (GET, POST, PUT, DELETE) kullanarak standart bir yapıda veri alışverişi sağlayan mimari stildir.",
+    "ornek": "Sunucudaki /api/kavramlar adresine GET isteği atılarak tüm terimlerin listelenmesi."
+  },
+  {
+    "id": 24,
+    "terim": "Node.js",
+    "ingilizce": "Node.js Runtime",
+    "hafta": 11,
+    "tanim": "JavaScript kodlarının tarayıcı dışında, doğrudan sunucu tarafında çalıştırılmasını sağlayan açık kaynaklı çalıştırma ortamıdır.",
+    "ornek": "Arka uçta web sunucusu kurmak ve veritabanı işlemlerini JavaScript ile yönetmek."
+  },
+  {
+    "id": 25,
+    "terim": "Ara Yazılım",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen HTTP isteği ile döndürülecek yanıt arasında çalışan; kimlik doğrulama, veri kontrolü veya günlükleme yapan ara katman fonksiyonudur.",
+    "ornek": "Bir sayfaya erişim izni vermeden önce kullanıcının giriş yapıp yapmadığını kontrol eden ara yazılım."
   }
 ]
