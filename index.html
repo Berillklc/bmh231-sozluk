@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü – Beril Kılcı</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="site-baslik">
+    <h1>BMH231 Kavram Sözlüğü</h1>
+    <p>Web Programlama dersi kapsamında işlenen temel kavramların, tanımların ve örneklerin derlendiği sözlük.</p>
+    <p class="yazar">Beril Kılcı</p>
+  </header>
+
+  <nav class="arac-cubugu" aria-label="Arama ve hafta filtreleme araçları">
+    <div class="arama-kutusu">
+      <label for="arama">Kavram Ara:</label>
+      <input type="search" id="arama" name="arama" placeholder="Örn: DNS, HTTP, SSR...">
+    </div>
+    <div class="hafta-dugmeleri" role="group" aria-label="Hafta seçimi">
+      <button type="button" class="aktif">Tümü</button>
+      <button type="button">Hafta 3</button>
+      <button type="button">Hafta 4</button>
+      <button type="button">Hafta 5</button>
+      <button type="button">Hafta 6</button>
+      <button type="button">Hafta 7</button>
+      <button type="button">Hafta 8</button>
+      <button type="button">Hafta 9</button>
+      <button type="button">Hafta 10</button>
+      <button type="button">Hafta 11</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="kart-listesi" aria-label="Kavram kartları">
+      <article class="kart">
+        <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p>İnternet sitelerinin alan adlarını IP adreslerine çeviren sistemdir. Böylece kullanıcılar sayısal adresleri ezberlemek yerine site isimlerini kullanabilir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Tarayıcıya google.com yazdığımızda DNS, bu alan adının hangi IP adresine karşılık geldiğini bulur.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Durum Kodu <span class="ingilizce">Status Code</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p>Sunucunun gelen isteğe nasıl cevap verdiğini gösteren sayısal koddur. İsteğin başarılı olup olmadığını veya bir hata oluşup oluşmadığını belirtir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir web sayfası başarıyla açıldığında sunucu 200 durum kodunu gönderebilir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>HTTP <span class="ingilizce">Hypertext Transfer Protocol</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p>Tarayıcı ile web sunucusu arasında bilgi alışverişini sağlayan iletişim protokolüdür.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir internet sitesine girdiğimizde tarayıcının sunucudan sayfa içeriğini istemesi HTTP üzerinden gerçekleşir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>SSR <span class="ingilizce">Server-Side Rendering</span></h2>
+        <p class="etiket">Hafta 10</p>
+        <p>HTML içeriğinin her kullanıcı isteğinde sunucu tarafında oluşturulup tarayıcıya hazır hâlde gönderilmesi yöntemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir haber sitesine girildiğinde güncel başlıkların sunucuda HTML'e eklenip tarayıcıya iletilmesi SSR ile yapılır.</p>
+      </article>
+
+      <article class="kart">
+        <h2>CSR <span class="ingilizce">Client-Side Rendering</span></h2>
+        <p class="etiket">Hafta 10</p>
+        <p>Sayfanın temel HTML iskeletinin sunucudan boş gelip, asıl içeriğin tarayıcıda JavaScript çalıştırılarak oluşturulması yöntemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Tek sayfa uygulamalarında (SPA) verinin JSON olarak çekilip ekranda JavaScript ile kartlara dönüştürülmesi CSR örneğidir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>REST API <span class="ingilizce">Representational State Transfer API</span></h2>
+        <p class="etiket">Hafta 11</p>
+        <p>İstemci ve sunucu arasında HTTP metotlarını (GET, POST, PUT, DELETE) kullanarak veri alışverişi yapılmasını sağlayan mimari yaklaşımdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir uygulamanın sunucudaki kullanıcı listesini GET isteğiyle JSON formatında çekmesi REST API kullanımıdır.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-alt">
+    <p>BMH231 Web Programlama | Öğrenci No: 16008125068 | 2026</p>
+  </footer>
+</body>
+</html>
