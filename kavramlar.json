@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "Sunucuya gelen HTTP isteği ile döndürülecek yanıt arasında çalışan; kimlik doğrulama, veri kontrolü veya günlükleme yapan ara katman fonksiyonudur.",
     "ornek": "Bir sayfaya erişim izni vermeden önce kullanıcının giriş yapıp yapmadığını kontrol eden ara yazılım."
+  },
+  {
+    "id": 26,
+    "terim": "Sunucu Taraflı İşleme",
+    "ingilizce": "SSR (Server-Side Rendering)",
+    "hafta": 9,
+    "tanim": "Web sayfasının HTML içeriğinin her istekte tarayıcı yerine sunucuda oluşturulup istemciye hazır olarak gönderilmesi yöntemidir.",
+    "ornek": "Haber siteleri ve e-ticaret ürün sayfalarının arama motorları tarafından hızlı indekslenmesi için SSR kullanması."
+  },
+  {
+    "id": 27,
+    "terim": "Statik Site Üretimi",
+    "ingilizce": "SSG (Static Site Generation)",
+    "hafta": 10,
+    "tanim": "Web sayfalarının ziyaretçi gelmeden önce derleme aşamasında tek seferde HTML olarak oluşturulup hızlıca sunulmasıdır.",
+    "ornek": "Blog ve dokümantasyon sitelerinin Astro veya benzeri araçlarla önceden derlenip GitHub Pages'te yayınlanması."
+  },
+  {
+    "id": 28,
+    "terim": "İstemci Taraflı İşleme",
+    "ingilizce": "CSR (Client-Side Rendering)",
+    "hafta": 9,
+    "tanim": "Sunucudan boş bir HTML iskeleti geldikten sonra sayfa içeriğinin tarayıcıda JavaScript ile oluşturulması yöntemidir.",
+    "ornek": "Bu sözlük uygulamasında kartların kavramlar.json dosyasından fetch ile çekilip tarayıcıda ekrana çizilmesi."
+  },
+  {
+    "id": 29,
+    "terim": "Tek Sayfa Uygulaması",
+    "ingilizce": "SPA (Single Page Application)",
+    "hafta": 9,
+    "tanim": "Tüm sayfanın yeniden yüklenmesine gerek kalmadan yalnızca değişen içeriğin JavaScript ile güncellendiği web uygulaması yapısıdır.",
+    "ornek": "Bir e-posta uygulamasında sekmeler arasında geçerken sayfanın yenilenmeden içeriğin değişmesi."
+  },
+  {
+    "id": 30,
+    "terim": "Arama Motoru Optimizasyonu",
+    "ingilizce": "SEO (Search Engine Optimization)",
+    "hafta": 12,
+    "tanim": "Bir web sitesinin Google gibi arama motorlarında daha üst sıralarda ve daha görünür çıkmasını sağlayan teknik ve içerik iyileştirmeleridir.",
+    "ornek": "Anlamlı HTML başlık etiketleri, meta açıklamaları ve hızlı açılan sayfalar hazırlamak."
   }
 ]
