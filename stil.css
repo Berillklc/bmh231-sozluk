@@ -176,3 +176,29 @@ main {
   font-size: 0.9rem;
   color: var(--soluk);
 }
+/* Koyu Tema */
+body.koyu-tema {
+  background-color: #181825;
+  color: #cdd6f4;
+}
+
+body.koyu-tema header,
+body.koyu-tema .kart,
+body.koyu-tema article {
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+  border-color: #45475a;
+}
+
+body.koyu-tema input[type="search"],
+body.koyu-tema input[type="text"],
+body.koyu-tema button {
+  background-color: #313244;
+  color: #cdd6f4;
+  border-color: #45475a;
+}
+
+body.koyu-tema button.secili {
+  background-color: #89b4fa;
+  color: #11111b;
+}

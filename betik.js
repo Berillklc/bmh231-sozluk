@@ -100,3 +100,12 @@ haftaDugmeleri.forEach((btn) => {
 });
 
 kavramlariYukle();
+const temaDugmesi = document.getElementById("tema-dugmesi");
+
+if (temaDugmesi) {
+  temaDugmesi.addEventListener("click", () => {
+    document.body.classList.toggle("koyu-tema");
+    const koyuMu = document.body.classList.contains("koyu-tema");
+    temaDugmesi.textContent = koyuMu ? "Açık Tema" : "Koyu Tema";
+  });
+}
