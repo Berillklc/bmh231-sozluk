@@ -1,11 +1,23 @@
+/* Açık Tema (Modern Siyah - Beyaz - Gri, yüksek kontrast) */
 :root {
-  --arkaplan: #f7f5f2;
+  --arkaplan: #f5f5f5;
   --kart-bg: #ffffff;
-  --yazi: #222222;
-  --soluk: #595959;
-  --vurgu: #2b4c7e;
-  --vurgu-acik: #e8eef6;
-  --kenarlik: #dedad3;
+  --yazi: #111111;
+  --soluk: #4a4a4a;
+  --vurgu: #111111;
+  --vurgu-acik: #eaeaea;
+  --kenarlik: #d4d4d4;
+}
+
+/* Koyu Tema (Modern Siyah - Beyaz - Gri, yüksek kontrast) */
+body.koyu-tema {
+  --arkaplan: #121212;
+  --kart-bg: #1e1e1e;
+  --yazi: #f5f5f5;
+  --soluk: #c2c2c2;
+  --vurgu: #f5f5f5;
+  --vurgu-acik: #2c2c2c;
+  --kenarlik: #3a3a3a;
 }
 
 * {
@@ -22,6 +34,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .site-baslik {
@@ -32,7 +45,7 @@ body {
 }
 
 .site-baslik h1 {
-  color: var(--vurgu);
+  color: var(--yazi);
   font-size: clamp(1.6rem, 4vw, 2.2rem);
   margin-bottom: 0.4rem;
 }
@@ -73,6 +86,7 @@ body {
 .arama-kutusu label {
   font-weight: 600;
   white-space: nowrap;
+  color: var(--yazi);
 }
 
 .arama-kutusu input[type="search"] {
@@ -81,6 +95,12 @@ body {
   border: 1px solid var(--kenarlik);
   border-radius: 6px;
   font-size: 0.95rem;
+  background-color: var(--arkaplan);
+  color: var(--yazi);
+}
+
+.arama-kutusu input[type="search"]::placeholder {
+  color: var(--soluk);
 }
 
 .arama-kutusu input[type="search"]:focus {
@@ -94,7 +114,8 @@ body {
   gap: 0.45rem;
 }
 
-.hafta-dugmeleri button {
+.hafta-dugmeleri button,
+header button {
   padding: 0.45rem 0.75rem;
   border: 1px solid var(--kenarlik);
   border-radius: 6px;
@@ -102,12 +123,15 @@ body {
   color: var(--yazi);
   font-size: 0.88rem;
   cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .hafta-dugmeleri button:hover,
-.hafta-dugmeleri button.aktif {
+.hafta-dugmeleri button.aktif,
+.hafta-dugmeleri button.secili,
+header button:hover {
   background-color: var(--vurgu);
-  color: #ffffff;
+  color: var(--kart-bg);
   border-color: var(--vurgu);
 }
 
@@ -128,7 +152,7 @@ main {
   border: 1px solid var(--kenarlik);
   border-radius: 10px;
   padding: 1.25rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
@@ -153,7 +177,8 @@ main {
   display: inline-block;
   align-self: flex-start;
   background-color: var(--vurgu-acik);
-  color: var(--vurgu);
+  color: var(--yazi);
+  border: 1px solid var(--kenarlik);
   font-size: 0.8rem;
   font-weight: 700;
   padding: 0.2rem 0.65rem;
@@ -175,30 +200,4 @@ main {
   text-align: center;
   font-size: 0.9rem;
   color: var(--soluk);
-}
-/* Koyu Tema */
-body.koyu-tema {
-  background-color: #181825;
-  color: #cdd6f4;
-}
-
-body.koyu-tema header,
-body.koyu-tema .kart,
-body.koyu-tema article {
-  background-color: #1e1e2e;
-  color: #cdd6f4;
-  border-color: #45475a;
-}
-
-body.koyu-tema input[type="search"],
-body.koyu-tema input[type="text"],
-body.koyu-tema button {
-  background-color: #313244;
-  color: #cdd6f4;
-  border-color: #45475a;
-}
-
-body.koyu-tema button.secili {
-  background-color: #89b4fa;
-  color: #11111b;
 }
